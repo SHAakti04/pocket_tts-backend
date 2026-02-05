@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+transformers
+soundfile
+numpy
+pydantic
+huggingface_hub
+python-dotenv
+sentencepiece
